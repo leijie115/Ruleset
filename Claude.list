@@ -1,9 +1,7 @@
 # NAME: Claude
 # AUTHOR: blackmatrix7
-# UPDATED: 2025-06-06 09:20:01
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 2
-# TOTAL: 3
+# UPDATED: 2026-11-20
+# TOTAL: 20
 PROCESS-NAME,claude
 DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,anthropic.com
@@ -24,3 +22,12 @@ DOMAIN-KEYWORD,claude
 DOMAIN-SUFFIX,slack-imgs.com
 DOMAIN-SUFFIX,slack.com
 DOMAIN-SUFFIX,slack-edge.com
+
+# Claude Code 遥测：仅匹配具体主机，不接管整个 Datadog 域名。
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
+
+# Anthropic IP/ASN 兜底：仅匹配已有目的 IP，不额外解析域名。
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
+IP-ASN,399358,no-resolve
