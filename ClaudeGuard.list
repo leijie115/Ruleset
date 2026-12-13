@@ -1,0 +1,18 @@
+# NAME: ClaudeGuard
+# UPDATED: 2026-12-13
+# TOTAL: 10
+
+# Claude 核心域名，用于专属代理分流和 DNS 防直连保护。
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+
+# Claude API、控制台和网页端的入口网段，仅匹配已有目的 IP。
+# https://platform.claude.com/docs/en/api/ip-addresses#inbound-ip-addresses
+IP-CIDR,160.79.104.0/23,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
+IP-CIDR6,2607:6bc0::/48,no-resolve
