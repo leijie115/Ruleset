@@ -1,9 +1,10 @@
 # NAME: Claude
 # AUTHOR: blackmatrix7
 # UPDATED: 2026-12-13
-# TOTAL: 21
+# TOTAL: 22
 PROCESS-NAME,claude
 DOMAIN,ip.net.coffee
+DOMAIN-SUFFIX,d.ip.net.coffee
 DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
