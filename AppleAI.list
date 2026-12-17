@@ -1,7 +1,7 @@
 # NAME: AppleAI
 # Apple Intelligence / Siri / Private Cloud Compute 及其中继（Apple Relay via Cloudflare & Fastly）
-# 这些域名需要走支持 Apple Intelligence 的地区（如美国）出口，须排在 Apple 通用规则之前
-# UPDATED: 2026-10-08
+# 使用 Apple AI 策略组出口，须排在 Apple 通用规则之前
+# UPDATED: 2026-12-17
 
 # Siri / Apple Intelligence 服务端
 DOMAIN-SUFFIX,smoot.apple.com
@@ -15,3 +15,11 @@ DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
+
+# 同走 Apple AI 策略的 iCloud、App Store 和软件更新服务
+DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN-SUFFIX,amp-api.apps.apple.com
+DOMAIN-SUFFIX,configuration.apple.com
+DOMAIN-SUFFIX,mesu.apple.com
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN-SUFFIX,xp.apple.com
