@@ -6,7 +6,7 @@
 #   - stripe / sentry / auth0 / statsig / intercom / arkoselabs / challenges.cloudflare.com 等：很多网站共用的 SaaS
 #   - IP-ASN 14061 / 20473：DigitalOcean、Vultr 整个机房
 # Claude 见 Claude.list；Microsoft / GitHub Copilot 排在本规则之前的 Bing、Microsoft、GitHub 规则已接住，这里不重复
-# UPDATED: 2026-11-01
+# UPDATED: 2026-12-23
 
 # OpenAI / ChatGPT
 DOMAIN-KEYWORD,openai
@@ -39,6 +39,7 @@ DOMAIN-SUFFIX,grok.com
 
 # Meta AI
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metademolab.com
 
 # 其他 AI 服务
