@@ -1,5 +1,5 @@
 # NAME: AIPlatform
-# OpenClash「💬 AI平台」用，替代 ACL4SSR 的 AI / OpenAi、blackmatrix7 的 Copilot、liandu2024 的 Gemini / Grok / MetaAi
+# OpenClash「💬 AI平台」用，替代 ACL4SSR 的 AI / OpenAi、blackmatrix7 的 Copilot、liandu2024 的 Gemini / Grok
 # 只收 AI 服务自身的域名，不收第三方公共服务：
 #   - android.googleapis.com：Google Play 服务通用接口，不是 Gemini 专属，交给 Google 规则
 #   - googleusercontent.com：Google 用户内容 CDN，已归入 GooglePhotos.list
@@ -36,11 +36,6 @@ DOMAIN,ai.google.dev
 # xAI / Grok
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
-
-# Meta AI
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,metademolab.com
 
 # 其他 AI 服务
 DOMAIN-SUFFIX,mistral.ai
